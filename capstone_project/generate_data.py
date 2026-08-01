@@ -13,7 +13,7 @@ Produces 4 CSV files inside ./data/:
 Run:
     python generate_data.py
 """
-
+#imports
 import csv
 import os
 import random

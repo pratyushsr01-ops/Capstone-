@@ -1,0 +1,31 @@
+{
+  "patterns": [
+    {
+      "id": "1785611845283-1sttl7ouk28",
+      "type": "architecture",
+      "description": "ES module imports",
+      "example": "import random\nfrom ",
+      "language": "python",
+      "frequency": 18,
+      "lastSeen": 1785611868434
+    }
+  ],
+  "preferredLanguages": [
+    "python"
+  ],
+  "namingConventions": {
+    "variables": "camelCase",
+    "functions": "camelCase",
+    "classes": "PascalCase",
+    "files": "camelCase"
+  },
+  "stylePreferences": {
+    "indentation": "spaces",
+    "indentSize": 4,
+    "semicolons": false,
+    "quotes": "double",
+    "trailingCommas": false
+  },
+  "architectureNotes": [],
+  "lastUpdated": 1785611868434
+}
